@@ -147,15 +147,15 @@
             <p class="serif text-[#c5a059] text-lg md:text-xl mb-8 md:mb-6 uppercase tracking-widest">University Law College</p>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-12 text-[10px] text-slate-500 uppercase tracking-[0.2em]">
-                <!-- Vice-President (Left) -->
-                <div class="flex flex-col items-center">
-                    <p>Vice-President</p>
-                    <span class="text-white block mt-1 font-bold italic text-sm">Sahana M</span>
-                </div>
-                <!-- President (Middle) -->
+                <!-- President (Left) -->
                 <div class="flex flex-col items-center">
                     <p>President</p>
                     <span class="text-white block mt-1 font-bold italic text-sm">Deeksha Manjunath</span>
+                </div>
+                <!-- Vice-President (Middle) -->
+                <div class="flex flex-col items-center">
+                    <p>Vice-President</p>
+                    <span class="text-white block mt-1 font-bold italic text-sm">Sahana M</span>
                 </div>
                 <!-- Finance Administrator (Right) -->
                 <div class="flex flex-col items-center">
@@ -164,11 +164,30 @@
                 </div>
             </div>
 
-            <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-10">
-                <a href="https://www.instagram.com/lexoria26" target="_blank" class="text-[#c5a059] hover:text-white transition uppercase text-[10px] tracking-widest font-bold flex items-center">
-                    <i class="fa-brands fa-instagram text-xl mr-2"></i>@lexoria26
-                </a>
-                <span class="text-[10px] tracking-widest text-slate-400 uppercase">Contact: 99455 37006 / 7259603345</span>
+            <!-- Contact Links Row (Grid Layout for perfect alignment) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 pt-8 border-t border-white/5 items-center">
+                
+                <!-- Email (Left on Desktop) -->
+                <div class="flex justify-center md:justify-start">
+                    <a href="mailto:lexoria26.ulcbu@gmail.com" target="_blank" rel="noopener noreferrer" class="text-[#c5a059] hover:text-white transition uppercase text-[10px] tracking-widest font-bold flex items-center">
+                        <i class="fa-regular fa-envelope text-xl mr-2"></i>lexoria26.ulcbu@gmail.com
+                    </a>
+                </div>
+
+                <!-- Instagram (Center on Desktop) -->
+                <div class="flex justify-center">
+                    <a href="https://www.instagram.com/lexoria26" target="_blank" class="text-[#c5a059] hover:text-white transition uppercase text-[10px] tracking-widest font-bold flex items-center">
+                        <i class="fa-brands fa-instagram text-xl mr-2"></i>@lexoria26
+                    </a>
+                </div>
+
+                <!-- Phone (Right on Desktop) -->
+                <div class="flex justify-center md:justify-end">
+                    <span class="text-[10px] tracking-widest text-slate-400 uppercase flex items-center">
+                        <i class="fa-solid fa-phone text-lg mr-2 text-[#c5a059]"></i> 7259603345 / 99455 37006
+                    </span>
+                </div>
+
             </div>
         </div>
     </footer>
@@ -186,5 +205,5 @@
         }, 1000);
     </script>
 </body>
-
 </html>
+
